@@ -22,7 +22,7 @@ OAuth: the-session-uuid
 ```
 {
   "startVmInstance": {
-    "uuid": "3c12f7f330c34e71a771a55bd6a780ad"
+    "uuid": "e70a87021489444da7cb92a380282ba1"
   },
   "systemTags": [],
   "userTags": []
@@ -39,11 +39,9 @@ OAuth: the-session-uuid
 
 |名字|类型|描述|默认可选值|起始版本|
 |---|---|---|---|---|
-|uuid (可选)|String|||0.6|
-|clusterUuid|String|||0.6|
-|hostUuid|String|||0.6|
-|systemTags|List|||0.6|
-|userTags|List|||0.6|
+|uuid|String|||0.6|
+|clusterUuid (可选)|String|||0.6|
+|hostUuid (可选)|String|||0.6|
 
 
 ## API返回
@@ -55,50 +53,50 @@ OAuth: the-session-uuid
 ```
 {
   "inventory": {
-    "uuid": "fd2dd5503f3a4649812ab6bff1f52e00",
+    "uuid": "5291d7c5b9754c1a8443bea04be04bf4",
     "name": "Test-VM",
     "description": "web server VM",
-    "zoneUuid": "2c5b2187ac63497fa8a0da8dcda19579",
-    "clusterUuid": "a815c6e595bb4d4bb320c5033b972e22",
-    "imageUuid": "f02a618835e048efae597b1946b40f9e",
-    "hostUuid": "f2c0b992784f46019050df5e296b099d",
-    "lastHostUuid": "747729bbe4f549e78e9afaae0d621f99",
-    "instanceOfferingUuid": "dac85d87707a4a3ebb99a70674390a8d",
-    "rootVolumeUuid": "07e380d211c747ae8f71721cef331b18",
+    "zoneUuid": "a66dcbb6b1d14ddea39b8df364b531d7",
+    "clusterUuid": "f4e0cd648fc54e04abcf7f8d8da22a43",
+    "imageUuid": "648e250a0f9d43d999e9c28bd063dea8",
+    "hostUuid": "01459d81a03c44e38c70aeac1a731ef6",
+    "lastHostUuid": "fd98d64401184ddaaadb9f89b1d022b9",
+    "instanceOfferingUuid": "7ca600ce04374ba7830d460c75d4fde2",
+    "rootVolumeUuid": "75ad5d74e51a41678405eb5cf90396ae",
     "platform": "Linux",
-    "defaultL3NetworkUuid": "6bb8361de1374151b475d489817d853e",
+    "defaultL3NetworkUuid": "75673f97cad346c2a2ad534849b9de56",
     "type": "UserVm",
     "hypervisorType": "KVM",
     "memorySize": 8.589934592E9,
     "cpuNum": 1.0,
     "allocatorStrategy": "LastHostPreferredAllocatorStrategy",
-    "createDate": "Dec 27, 2016 2:08:29 PM",
-    "lastOpDate": "Dec 27, 2016 2:08:29 PM",
+    "createDate": "Dec 27, 2016 2:24:57 PM",
+    "lastOpDate": "Dec 27, 2016 2:24:57 PM",
     "state": "Running",
     "vmNics": [
       {
-        "uuid": "289300a3f1f148be9a337b5aabfa53e8",
-        "vmInstanceUuid": "fd2dd5503f3a4649812ab6bff1f52e00",
-        "usedIpUuid": "2f1ac31a929448e790cd36fe96bf55f9",
-        "l3NetworkUuid": "6bb8361de1374151b475d489817d853e",
+        "uuid": "9c8246cfa1a0480ab59ccf04da8f225c",
+        "vmInstanceUuid": "5291d7c5b9754c1a8443bea04be04bf4",
+        "usedIpUuid": "c4c82cc3a6624175ab23747a70a0409e",
+        "l3NetworkUuid": "75673f97cad346c2a2ad534849b9de56",
         "ip": "192.168.1.10",
         "mac": "00:0c:29:bd:99:fc",
         "netmask": "255.255.255.0",
         "gateway": "192.168.1.1",
         "deviceId": 0.0,
-        "createDate": "Dec 27, 2016 2:08:29 PM",
-        "lastOpDate": "Dec 27, 2016 2:08:29 PM"
+        "createDate": "Dec 27, 2016 2:24:57 PM",
+        "lastOpDate": "Dec 27, 2016 2:24:57 PM"
       }
     ],
     "allVolumes": [
       {
-        "uuid": "07e380d211c747ae8f71721cef331b18",
-        "name": "Root-Volume-For-VM-fd2dd5503f3a4649812ab6bff1f52e00",
-        "primaryStorageUuid": "6b2827684a2c4c6b86fcd480800805ce",
-        "vmInstanceUuid": "fd2dd5503f3a4649812ab6bff1f52e00",
-        "diskOfferingUuid": "894520bfac3a499b85a237c2b675f2c5",
-        "rootImageUuid": "f02a618835e048efae597b1946b40f9e",
-        "installPath": "/zstack_ps//rootVolumes/acct-36c27e8ff05c4780bf6d2fa65700f22e/vol-07e380d211c747ae8f71721cef331b18/07e380d211c747ae8f71721cef331b18.qcow2",
+        "uuid": "75ad5d74e51a41678405eb5cf90396ae",
+        "name": "Root-Volume-For-VM-5291d7c5b9754c1a8443bea04be04bf4",
+        "primaryStorageUuid": "4d140c5dba294b688d7c5b45e1429bdf",
+        "vmInstanceUuid": "5291d7c5b9754c1a8443bea04be04bf4",
+        "diskOfferingUuid": "5ea35d926dce4d2f9a876a6f16c101c9",
+        "rootImageUuid": "648e250a0f9d43d999e9c28bd063dea8",
+        "installPath": "/zstack_ps//rootVolumes/acct-36c27e8ff05c4780bf6d2fa65700f22e/vol-75ad5d74e51a41678405eb5cf90396ae/75ad5d74e51a41678405eb5cf90396ae.qcow2",
         "type": "Root",
         "format": "qcow2",
         "size": 1.073741824E11,
@@ -106,8 +104,8 @@ OAuth: the-session-uuid
         "deviceId": 0.0,
         "state": "Enabled",
         "status": "Ready",
-        "createDate": "Dec 27, 2016 2:08:29 PM",
-        "lastOpDate": "Dec 27, 2016 2:08:29 PM"
+        "createDate": "Dec 27, 2016 2:24:57 PM",
+        "lastOpDate": "Dec 27, 2016 2:24:57 PM"
       }
     ]
   },
