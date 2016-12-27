@@ -22,7 +22,7 @@ OAuth: the-session-uuid
 ```
 {
   "startVmInstance": {
-    "uuid": "e93f35e2a3814766bdd60c7e997c0608"
+    "uuid": "3c12f7f330c34e71a771a55bd6a780ad"
   },
   "systemTags": [],
   "userTags": []
@@ -55,50 +55,50 @@ OAuth: the-session-uuid
 ```
 {
   "inventory": {
-    "uuid": "b4f72e2b21864f08bcad44d5a49c04b1",
+    "uuid": "fd2dd5503f3a4649812ab6bff1f52e00",
     "name": "Test-VM",
     "description": "web server VM",
-    "zoneUuid": "b883b477c7cd40dea14d4c64b525087e",
-    "clusterUuid": "7bf2e56f381f46a1b7d7103d576d014c",
-    "imageUuid": "62963a2a6a6b474cb329e2f2c34a3d88",
-    "hostUuid": "852d2aeb9e9a4a899292fd690d6967e0",
-    "lastHostUuid": "513f91482b20485fa9c465f01cfab761",
-    "instanceOfferingUuid": "2a8c4b45602e49c087504bc2eab30056",
-    "rootVolumeUuid": "a5e4cafa9e7442b4b53f34d778e0b83f",
+    "zoneUuid": "2c5b2187ac63497fa8a0da8dcda19579",
+    "clusterUuid": "a815c6e595bb4d4bb320c5033b972e22",
+    "imageUuid": "f02a618835e048efae597b1946b40f9e",
+    "hostUuid": "f2c0b992784f46019050df5e296b099d",
+    "lastHostUuid": "747729bbe4f549e78e9afaae0d621f99",
+    "instanceOfferingUuid": "dac85d87707a4a3ebb99a70674390a8d",
+    "rootVolumeUuid": "07e380d211c747ae8f71721cef331b18",
     "platform": "Linux",
-    "defaultL3NetworkUuid": "63fcc70caf1e4304a191ef353f931edd",
+    "defaultL3NetworkUuid": "6bb8361de1374151b475d489817d853e",
     "type": "UserVm",
     "hypervisorType": "KVM",
     "memorySize": 8.589934592E9,
     "cpuNum": 1.0,
     "allocatorStrategy": "LastHostPreferredAllocatorStrategy",
-    "createDate": "Dec 27, 2016 1:36:20 PM",
-    "lastOpDate": "Dec 27, 2016 1:36:20 PM",
+    "createDate": "Dec 27, 2016 2:08:29 PM",
+    "lastOpDate": "Dec 27, 2016 2:08:29 PM",
     "state": "Running",
     "vmNics": [
       {
-        "uuid": "4c5d0df7d24b4ed0a916c7234a300a20",
-        "vmInstanceUuid": "b4f72e2b21864f08bcad44d5a49c04b1",
-        "usedIpUuid": "8c42b3c07e674d1983b40de9de3117b3",
-        "l3NetworkUuid": "63fcc70caf1e4304a191ef353f931edd",
+        "uuid": "289300a3f1f148be9a337b5aabfa53e8",
+        "vmInstanceUuid": "fd2dd5503f3a4649812ab6bff1f52e00",
+        "usedIpUuid": "2f1ac31a929448e790cd36fe96bf55f9",
+        "l3NetworkUuid": "6bb8361de1374151b475d489817d853e",
         "ip": "192.168.1.10",
         "mac": "00:0c:29:bd:99:fc",
         "netmask": "255.255.255.0",
         "gateway": "192.168.1.1",
         "deviceId": 0.0,
-        "createDate": "Dec 27, 2016 1:36:20 PM",
-        "lastOpDate": "Dec 27, 2016 1:36:20 PM"
+        "createDate": "Dec 27, 2016 2:08:29 PM",
+        "lastOpDate": "Dec 27, 2016 2:08:29 PM"
       }
     ],
     "allVolumes": [
       {
-        "uuid": "a5e4cafa9e7442b4b53f34d778e0b83f",
-        "name": "Root-Volume-For-VM-b4f72e2b21864f08bcad44d5a49c04b1",
-        "primaryStorageUuid": "6a50909327944c3f8f3b4abc67b6791d",
-        "vmInstanceUuid": "b4f72e2b21864f08bcad44d5a49c04b1",
-        "diskOfferingUuid": "88553f01b39d480e80c782d59f42629b",
-        "rootImageUuid": "62963a2a6a6b474cb329e2f2c34a3d88",
-        "installPath": "/zstack_ps//rootVolumes/acct-36c27e8ff05c4780bf6d2fa65700f22e/vol-a5e4cafa9e7442b4b53f34d778e0b83f/a5e4cafa9e7442b4b53f34d778e0b83f.qcow2",
+        "uuid": "07e380d211c747ae8f71721cef331b18",
+        "name": "Root-Volume-For-VM-fd2dd5503f3a4649812ab6bff1f52e00",
+        "primaryStorageUuid": "6b2827684a2c4c6b86fcd480800805ce",
+        "vmInstanceUuid": "fd2dd5503f3a4649812ab6bff1f52e00",
+        "diskOfferingUuid": "894520bfac3a499b85a237c2b675f2c5",
+        "rootImageUuid": "f02a618835e048efae597b1946b40f9e",
+        "installPath": "/zstack_ps//rootVolumes/acct-36c27e8ff05c4780bf6d2fa65700f22e/vol-07e380d211c747ae8f71721cef331b18/07e380d211c747ae8f71721cef331b18.qcow2",
         "type": "Root",
         "format": "qcow2",
         "size": 1.073741824E11,
@@ -106,8 +106,8 @@ OAuth: the-session-uuid
         "deviceId": 0.0,
         "state": "Enabled",
         "status": "Ready",
-        "createDate": "Dec 27, 2016 1:36:20 PM",
-        "lastOpDate": "Dec 27, 2016 1:36:20 PM"
+        "createDate": "Dec 27, 2016 2:08:29 PM",
+        "lastOpDate": "Dec 27, 2016 2:08:29 PM"
       }
     ]
   },
